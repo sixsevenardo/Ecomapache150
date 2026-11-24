@@ -1,0 +1,147 @@
+
+/* Configuracion general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F4F7EF;
+    color: #344b35;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+
+header {
+    background-color:#477C4D ;
+    color: white;
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c9e6a5;
+}
+
+/* Portada */
+
+.portada {
+    text-align: center;
+    padding: 100px 20px;
+    background-color: #dcebd3;
+}
+
+.portada h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.portada p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Boton */
+
+.boton {
+    display: inline-block;
+    background-color: #477c4d;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+}
+
+.boton:hover {
+    background-color: #315c3a;
+}
+
+/* Ideas */
+
+.ideas {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.ideas h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 250px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.tarjeta h3 {
+    margin-bottom: 12px;
+}
+
+/* Nosotros */
+
+.nosotros {
+    background-color: #e3eddf;
+    text-align: center;
+    padding: 60px 12%;
+}
+
+.nosotros h2 {
+    margin-bottom: 15px;
+}
+
+/* Pie de pagina */
+
+footer {
+    background-color: #315c3a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Adaptacion para celulares */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 6px;
+    }
+
+    .portada h2 {
+        font-size: 28px;
+    }
+
+}
