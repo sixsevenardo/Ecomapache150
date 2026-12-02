@@ -217,25 +217,33 @@ footer {
     }
 
     .tarjeta {
-        width: 60%;
-        max-width: 90px;
+        width: 85%;
+        max-width: 260px;
         padding: 10px;
     }
 
+    /* Imagenes del catalogo */
     .contenedor-tarjetas img {
-        width: 40%;
-        height: 110px;
-        object-fit: cover;
+        display: block;
+        width: 65%;
+        height: 150px;
+        object-fit: contain;
+        margin: 0 auto 12px;
     }
 
+    /* Contenedor de tutoriales */
     .detalle {
         margin: 15px;
         padding: 18px;
     }
 
+    /* Imagenes de tutoriales */
     .detalle img {
-        width: 100%;
-        max-height: 120px;
-        object-fit: cover;
+        display: block;
+        width: 85%;
+        height: 220px;
+        max-height: none;
+        object-fit: contain;
+        margin: 0 auto 20px;
     }
 }
