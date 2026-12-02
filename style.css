@@ -222,7 +222,7 @@ footer {
         padding: 15px;
     }
 
-    .tarjeta img {
+    .contenedor-tarjetas img {
         width: 100%;
         height: 140px;
         object-fit: cover;
