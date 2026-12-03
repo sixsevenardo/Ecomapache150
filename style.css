@@ -140,7 +140,7 @@ nav a:hover {
     background-color: white;
     padding: 20px;
     border-radius: 12px;
-    width: 250px;
+    width: 400px;
     flex-shrink: 0;
     box-shadow: 0 3px 10px rgba(0,0,0,0.08);
 }
@@ -150,7 +150,7 @@ nav a:hover {
 .contenedor-tarjetas img {
     display: block;
     width: 100%;
-    height: 150px;
+    height: 350px;
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 12px;
@@ -195,6 +195,7 @@ footer {
     padding: 25px;
     background-color: white;
     border-radius: 12px;
+    text-align: justify;
 }
 
 .detalle h2 {
