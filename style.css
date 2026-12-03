@@ -43,6 +43,14 @@ nav a:hover {
 
 /* Portada */
 
+.separador {
+    border: none;
+    height: 2px;
+    background-color: #477C4D;
+    width: 57%;
+    margin: 40px auto;
+}
+
 .portada {
     text-align: center;
     padding: 100px 20px;
@@ -57,6 +65,35 @@ nav a:hover {
 .portada p {
     font-size: 18px;
     margin-bottom: 30px;
+}
+
+/* Informacion adicional de la portada */
+
+.informacion-portada {
+    text-align: left;
+    margin-top: 50px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.informacion-portada h3 {
+    font-size: 24px;
+    margin-bottom: 12px;
+}
+
+.informacion-portada p {
+    font-size: 18px;
+}
+
+.informacion-portada ul {
+    padding-left: 25px;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+.informacion-portada li {
+    margin-bottom: 8px
 }
 
 /* Boton */
@@ -181,7 +218,7 @@ footer {
 .detalle ul,
 .detalle ol {
     padding-left: 25px;
-    margin-bottom: 20px;
+    margin-bottom: 30px;
 }
 
 /* Adaptacion para celulares */
